@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LaraCourses - Plataforma de Programação</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Ícones -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">
+    <img src="https://via.placeholder.com/35" alt="Logotipo" class="logo-img">
+    <span>LaraCourses</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="#inicio"><i class="fas fa-home"></i> Início</a></li>
+<li><a href="#cursos"><i class="fas fa-code"></i> Cursos</a></li>
+<li><a href="#sobre"><i class="fas fa-user"></i> Sobre</a></li>
+<li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
+</ul>
+
+<a href="#login" class="login-btn">Login</a>
+
+<div class="menu-toggle" id="mobile-menu">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+</header>
+
+<main>
+
+<section id="inicio">
+<div class="section-content">
+<h1>Aprende Programação do Zero ao Avançado</h1>
+<p>Plataforma online criada para ensinar programação de forma prática e moderna.</p>
+<a href="#cursos" class="cta-btn">Explorar Cursos</a>
+</div>
+</section>
+
+<section id="cursos">
+<div class="section-content">
+<h2>Nossos Cursos</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HTML & CSS</h3>
+<p>Aprende a criar websites modernos e responsivos.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Torna os teus sites interativos e dinâmicos.</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>Desenvolve lógica de programação e backend.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="sobre">
+<div class="section-content">
+<h2>Sobre a Plataforma</h2>
+<p>LaraCourses é um projeto escolar desenvolvido no 12º ano com o objetivo de criar uma plataforma moderna de ensino de programação.</p>
+</div>
+</section>
+
+<section id="contato">
+<div class="section-content">
+<h2>Contato</h2>
+<p>Email: laracourses@email.com</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 LaraCourses - Projeto Escolar 12º Ano</p>
+</footer>
+
+<script>
+const menu = document.getElementById('mobile-menu');
+const navLinks = document.querySelector('.nav-links');
+
+menu.addEventListener('click', () => {
+navLinks.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>
